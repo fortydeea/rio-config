@@ -44,7 +44,7 @@ keys = [
 
   # Escape sequences
   # Move cursor to the previous word
-  { key = "b", with = "control", esc = "\u001bb" },
+  { key = "p", with = "control", esc = "\u001bb" },
 
   # Move cursor to the next word
   { key = "e", with = "control", esc = "\u001bf" },
